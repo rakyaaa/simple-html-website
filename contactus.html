@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Rakesh Choudhary">
+    <meta name="description" content="Contact Information for the Food Plaza">
+    <link rel="icon" href="images/food-stall.png" type="image/x-icon">
+    <title>Contact Us - TFP</title>
+</head>
+<body>
+    <header>
+        <h1>
+            Contact The food Plaza
+        </h1>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="index.html#about">About TFP</a>
+                </li>
+                <li>
+                    <a href="index.html#menu">Our Menu</a>
+                </li>
+                <li>
+                    <a href="hours.html">Hours</a>
+                </li>
+            </ul>
+        </nav>
+        <figure>
+            <img src="images/vada-pav-500x298.png" width="500" height="298" title="Delicious Vada Pav" alt="delecious vada pav">
+            <img src="images/coke-500x297.png" width="500" height="297" title="Cold Drinks" alt="cold drinks">
+            <figcaption>Delicious Vada Pav and a Cold Drink</figcaption>
+        </figure>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <h2>Our Contact Form</h2>
+            <form action="https://httpbin.org/post" method="post">
+                <fieldset>
+                    <legend>
+                        Send Us A Message!!
+                    </legend>
+                    <P>
+                        <label for="name">Name: </label>
+                        <input type="text" name="name" id="name" placeholder="Your Name" required>
+                    </P>
+                    <P>
+                        <label for="email">Email: </label>
+                        <input type="email" name="email" id="email" placeholder="Your Email" required>
+                    </P>
+                    <P>
+                        <label for="message">Your Message: </label><br>
+                        <textarea cols="30" rows="10" name="message" id="message" placeholder=" Type Your Message here"></textarea>
+                    </P>
+                    <button type="submit">Send</button>
+                    <button type="reset">Reset</button>
+                </fieldset>
+            </form>
+        </section>
+        <section>
+            <h2>Our Location</h2>
+            <address>
+                Shop no 2, Bhairav Deep CHS, Mauli Chowk, Opposite Patel's R Mart, Shirgaon, Badlapur East, 421503.
+                <br>
+                Phone: <a href="tel:1111111111">1111111111</a>
+            </address>
+        </section>
+
+    </main>
+    <hr>
+    <footer>
+        <p>
+            Copyright &copy; The Food Plaza
+        </p>
+    </footer>
+</body>
+</html>
